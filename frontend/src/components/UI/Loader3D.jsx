@@ -1,8 +1,7 @@
 import React, { useRef, useEffect, useState } from 'react';
 import { Canvas, useFrame } from '@react-three/fiber';
-import { Text, Box, Sphere, OrbitControls } from '@react-three/drei';
+import { Text, Box, Sphere } from '@react-three/drei';
 import { gsap } from 'gsap';
-import * as THREE from 'three';
 
 // 3D Code Matrix Component
 const CodeMatrix = () => {
