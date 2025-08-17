@@ -1,7 +1,6 @@
 import React, { Suspense, useState, useEffect } from 'react';
 import { BrowserRouter as Router, Routes, Route, useLocation } from 'react-router-dom';
 import { Canvas } from '@react-three/fiber';
-import { gsap } from 'gsap';
 
 // Components
 import ModernSidebar from './components/Navigation/ModernSidebar';
